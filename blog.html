@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>245030V</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="index.html" class="logo">Portfolio</a>
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+
+ <div class="heroblog">
+    <h1>Blog</h1>
+  </div>
+
+<div class="blogcontainer">
+ <div class="blog-card">
+    <img src="./assets/style.jpg" alt="Blog Image">
+    <div class="blog-content">
+      <h3>What is CSS?</h3>
+      <p>CSS is a styling technique we use to style our web pages. Before getting into CSS, we will have an introduction to HTML. Basically, HTML creates the plain structure of a web page. Yet it is not eye-catching as it is just the skeleton of the page. But we need to add colors to it, right? There comes CSS!</p>
+      <a href="https://medium.com/@chamath.theekshana2004/what-is-css-e8ff14d59e73">Read More On Medium →</a>
+    </div>
+  </div>
+  </div>
+
+   <footer>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="right">
+      N.H.C.T. Gunasekara
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+  </script>
+
+</body>
+</html>

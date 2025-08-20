@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>245030V</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="index.html" class="logo">Portfolio</a>
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+
+  <div class="containerhero">
+
+    <div class="text-boxhero">
+      <h2 style="text-align: center;font-weight: bold;font-style:normal;">About</h2><br><br><br>
+      <p>Hi, I’m Chamath Theekshana Gunasekara, an undergraduate at the University of Moratuwa, pursuing a degree in Information Technology and Management (ITM). I’m passionate about blending technology with problem-solving to create impactful solutions.<br><br>
+
+My interests lie in software development, data-driven decision making, and digital innovation, and I’m eager to explore how IT can be leveraged to improve businesses and communities. I enjoy working on projects that challenge my creativity, sharpen my technical skills, and contribute to meaningful outcomes.<br><br>
+
+Beyond academics, I’m continuously learning new technologies, building my portfolio through hands-on projects, and exploring opportunities to grow as a professional in the tech industry. My goal is to become a well-rounded IT professional who can bridge the gap between technology and management, driving both innovation and efficiency.</p>
+    </div>
+    
+    <div class="image-boxhero">
+      <img src="./assets/myimg.png" alt="My Image">
+    </div>
+  </div>
+
+
+
+
+  <h2 class="h2-tech">🚀 My Technology Expertise</h2>
+
+  <div class="carousel-container">
+    <div class="carousel-track" id="carouselTrack">
+      
+      <div class="carousel-item">
+        <img src="https://cdn.worldvectorlogo.com/logos/react-2.svg" alt="React">
+        <div class="tech-name">React</div>
+      </div>
+     
+      <div class="carousel-item">
+        <img src="https://cdn.worldvectorlogo.com/logos/java-4.svg" alt="Java">
+        <div class="tech-name">Java</div>
+      </div>
+      
+      <div class="carousel-item">
+        <img src="https://cdn.worldvectorlogo.com/logos/c-1.svg" alt="C">
+        <div class="tech-name">C</div>
+      </div>
+      
+      <div class="carousel-item">
+        <img src="https://cdn.worldvectorlogo.com/logos/firebase-1.svg" alt="Firebase">
+        <div class="tech-name">Firebase</div>
+      </div>
+      
+      <div class="carousel-item">
+        <img src="https://cdn.worldvectorlogo.com/logos/amazon-web-services-2.svg" alt="AWS">
+        <div class="tech-name">AWS</div>
+      </div>
+     
+      <div class="carousel-item">
+        <img src="https://cdn.worldvectorlogo.com/logos/nodejs-icon.svg" alt="NodeJS">
+        <div class="tech-name">NodeJS</div>
+      </div>
+     
+      <div class="carousel-item">
+        <img src="https://cdn.worldvectorlogo.com/logos/html-1.svg" alt="HTML">
+        <div class="tech-name">HTML</div>
+      </div>
+      
+      <div class="carousel-item">
+        <img src="https://cdn.worldvectorlogo.com/logos/css-3.svg" alt="CSS">
+        <div class="tech-name">CSS</div>
+      </div>
+      
+      <div class="carousel-item">
+        <img src="https://cdn.worldvectorlogo.com/logos/javascript-1.svg" alt="JavaScript">
+        <div class="tech-name">JavaScript</div>
+      </div>
+     
+      <div class="carousel-item">
+        <img src="https://cdn.worldvectorlogo.com/logos/bootstrap-5-1.svg" alt="Bootstrap">
+        <div class="tech-name">Bootstrap</div>
+      </div>
+      
+      <div class="carousel-item">
+        <img src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-1.svg" alt="MongoDB">
+        <div class="tech-name">MongoDB</div>
+      </div>
+          </div>
+
+   
+    <button class="carousel-btn prev" onclick="moveSlide(-1)">❮</button>
+    <button class="carousel-btn next" onclick="moveSlide(1)">❯</button>
+  </div>
+
+
+
+
+  <h2 class="h2edu">🎓 My Education</h2>
+
+  <div class="timeline">
+    <div class="timeline-step">
+      <h3>St. John’s College Panadura</h3>
+      <p>Schooling</p>
+    </div>
+    <div class="timeline-step">
+      <h3>Royal College Panadura</h3>
+      <p>Secondary Education</p>
+    </div>
+    <div class="timeline-step">
+      <h3>University of Moratuwa</h3>
+      <p>Undergraduate in ITM</p>
+    </div>
+  </div>
+
+
+
+  <footer>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="right">
+      N.H.C.T. Gunasekara
+    </div>
+  </footer>
+
+
+
+    <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("active");
+    }
+
+    let index = 0;
+    const track = document.getElementById("carouselTrack");
+    const items = document.querySelectorAll(".carousel-item");
+    const total = items.length;
+
+    function moveSlide(step) {
+      index = (index + step + total) % total;
+      track.style.transform = `translateX(-${index * 100}%)`;
+    }
+  </script>
+</body>
+
+</html>
